@@ -28,6 +28,7 @@ export async function verifyTransporterOnce() {
     await transporter.verify();
     console.log('📫 Mail transporter verified and ready.');
   } catch (err) {
+    
     console.error('⚠️  Mail transporter verification failed:', err?.message || err);
   }
 }
