@@ -9,6 +9,7 @@ const MAIL_PORT = Number(process.env.MAIL_PORT || 465);
 const MAIL_SECURE = process.env.MAIL_SECURE === 'true' || MAIL_PORT === 465;
 
 if (!MAIL_USER || !MAIL_PASS || !MAIL_RECEIVER) {
+  
   console.error('❌ MAIL_USER, MAIL_PASS, and MAIL_RECEIVER must be set.');
 }
 
