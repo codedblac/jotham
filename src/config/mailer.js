@@ -1,6 +1,6 @@
 import nodemailer from 'nodemailer';
 
-export const MAIL_USER = process.env.MAIL_USER;           // info@helbsacco.co.ke
+export const MAIL_USER = process.env.MAIL_USER;           // info@helbsacco.co.ke jkl
 
 export const MAIL_PASS = process.env.MAIL_PASS;           // cPanel mailbox password
 export const MAIL_RECEIVER = process.env.MAIL_RECEIVER;   // memberservices@helbsacco.co.ke
